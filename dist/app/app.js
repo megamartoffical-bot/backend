@@ -35,6 +35,10 @@ app.use((0, cors_1.default)({
         "https://www.cartx.com.bd",
         "https://admin.cartx.com.bd",
         "https://www.admin.cartx.com.bd",
+        "https://mega-mart.store",
+        "https://www.mega-mart.store",
+        "https://admin.mega-mart.store",
+        "https://apps.mega-mart.store",
     ],
     credentials: true,
 }));

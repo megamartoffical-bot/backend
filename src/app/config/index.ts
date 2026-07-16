@@ -1,7 +1,9 @@
 import dotenv from 'dotenv';
 import path from 'path';
 
-dotenv.config({ path: path.join((process.cwd(), '.env')) });
+// Load environment-specific env file, fall back to .env if not found
+const envFile = process.env.NODE_ENV === 'production' ? '.env.production' : '.env';
+dotenv.config({ path: path.join(process.cwd(), envFile) });
 
 export default {
   node_env: process.env.NODE_ENV,
