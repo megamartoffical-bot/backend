@@ -26,22 +26,29 @@ app.use(cookieParser());
 app.set("trust proxy", 1);
 app.use(express.urlencoded({ extended: true }));
 
+// CORS Configuration
+// Allowed origins for development and production
+const allowedOrigins = [
+  // Development environments
+  "http://localhost:5173",  // Vite dev server
+  "http://localhost:3000",  // Customer frontend
+  "http://localhost:3001",  // Admin dashboard
+  // Legacy domain
+  "https://cartx.com.bd",
+  "https://www.cartx.com.bd",
+  "https://admin.cartx.com.bd",
+  "https://www.admin.cartx.com.bd",
+  // MegaMart production domain
+  "https://mega-mart.store",
+  "https://www.mega-mart.store",
+  "https://admin.mega-mart.store",
+  "https://apps.mega-mart.store",
+];
+
 app.use(
   cors({
-    origin: [
-      "http://localhost:5173",
-      "http://localhost:3000",
-      "http://localhost:3001",
-      "https://cartx.com.bd",
-      "https://www.cartx.com.bd",
-      "https://admin.cartx.com.bd",
-      "https://www.admin.cartx.com.bd",
-      "https://mega-mart.store",
-      "https://www.mega-mart.store",
-      "https://admin.mega-mart.store",
-      "https://apps.mega-mart.store",
-    ],
-    credentials: true,
+    origin: allowedOrigins,
+    credentials: true, // Allow cookies and authorization headers
   }),
 );
 
