@@ -34,10 +34,10 @@ const allowedOrigins = [
   "http://localhost:3000",  // Customer frontend
   "http://localhost:3001",  // Admin dashboard
   // Legacy domain
-  "https://cartx.com.bd",
-  "https://www.cartx.com.bd",
-  "https://admin.cartx.com.bd",
-  "https://www.admin.cartx.com.bd",
+  "https://bekolpo.com",
+  "https://bekolpo.com",
+  "https://admin.bekolpo.com",
+  "https://www.admin.bekolpo.com",
   // MegaMart production domain
   "https://mega-mart.store",
   "https://www.mega-mart.store",
