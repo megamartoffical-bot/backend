@@ -23,7 +23,7 @@
 [INFO] 10:37:03 ts-node-dev ver. 2.0.0 (using ts-node ver. 10.9.2, typescript ver. 5.8.3)
 [dotenv@17.2.0] injecting env (34) from .env
 Example app listening on port 5000
-✅ Mega Mart site settings seeded successfully!
+✅ Bikolpo site settings seeded successfully!
 ```
 
 ---
@@ -222,11 +222,11 @@ Review these files for duplicate index definitions:
 ### Frontend Development
 ```bash
 # In separate terminals, setup:
-cd d:\Mega Mart\web
+cd d:\Bikolpo\web
 npm install
 npm run dev
 
-cd d:\Mega Mart\admin
+cd d:\Bikolpo\admin
 npm install
 npm run dev
 ```

@@ -7,29 +7,29 @@
 ═══════════════════════════════════════════════════════════════════════════════
 
 1. .env (PRODUCTION SECRET - DO NOT COMMIT)
-   Location: d:\Mega Mart\backend\.env
+   Location: d:\Bikolpo\backend\.env
    Status: ✅ Created with placeholder values
    Action: Update with ACTUAL credentials
 
 2. .env.example (SAFE TO COMMIT - FOR REFERENCE)
-   Location: d:\Mega Mart\backend\.env.example
+   Location: d:\Bikolpo\backend\.env.example
    Status: ✅ Created
    Purpose: Template for other developers
 
 3. ENV_SETUP.md (DETAILED GUIDE)
-   Location: d:\Mega Mart\backend\ENV_SETUP.md
+   Location: d:\Bikolpo\backend\ENV_SETUP.md
    Contains: Complete setup instructions in Bengali
 
 4. QUICK_START.md (5-MINUTE SETUP)
-   Location: d:\Mega Mart\backend\QUICK_START.md
+   Location: d:\Bikolpo\backend\QUICK_START.md
    Contains: Fast-track setup for developers
 
 5. ENV_CHECKLIST.md (STEP-BY-STEP VERIFICATION)
-   Location: d:\Mega Mart\backend\ENV_CHECKLIST.md
+   Location: d:\Bikolpo\backend\ENV_CHECKLIST.md
    Contains: Complete checklist for all setup phases
 
 6. verify-env.js (AUTOMATED VERIFICATION)
-   Location: d:\Mega Mart\backend\verify-env.js
+   Location: d:\Bikolpo\backend\verify-env.js
    Command: node verify-env.js
    Purpose: Verify .env file has all required variables
 

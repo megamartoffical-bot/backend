@@ -4,7 +4,7 @@
 
 - [ ] **`.env` ফাইল তৈরি** (✅ ইতিমধ্যে done)
   - `.env` file backend root directory এ আছে
-  - Location: `d:\Mega Mart\backend\.env`
+  - Location: `d:\Bikolpo\backend\.env`
 
 - [ ] **Dependencies Install**
   ```bash
@@ -69,7 +69,7 @@ node -e "console.log('Key 1:', require('crypto').randomBytes(32).toString('hex')
 ### 4.1 Google OAuth Setup
 - [ ] Google Cloud Console এ যান: https://console.cloud.google.com
 - [ ] নতুন project তৈরি করুন (or existing project এ)
-  - Project name: `Mega Mart` (or similar)
+  - Project name: `Bikolpo` (or similar)
 - [ ] OAuth consent screen configure করুন
   - [ ] User type: External (for development)
   - [ ] Required fields fill করুন

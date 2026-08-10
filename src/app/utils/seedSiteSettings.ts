@@ -5,14 +5,14 @@ export const seedSiteSettings = async () => {
 
   if (!existing) {
     await SiteSettingsModel.create({
-      siteName: 'Mega Mart',
+      siteName: 'Bikolpo',
       siteLogo:
         'https://www.nkitseva.com/storage/logos/HEVUGuWXvKwdnGK7tncnpKF8rqcEHl1bxwV2qk5y.png',
       contactEmail: 'support@megamart.com',
       contactPhone: '+8801712345678',
       contactAddress: 'House #45, Road #12, Dhanmondi, Dhaka-1209, Bangladesh',
       about:
-        'Mega Mart is your one-stop online shopping destination for electronics, fashion, groceries, and more. We aim to provide high-quality products at unbeatable prices with fast delivery and trusted service.',
+        'Bikolpo is your one-stop online shopping destination for electronics, fashion, groceries, and more. We aim to provide high-quality products at unbeatable prices with fast delivery and trusted service.',
       socialLinks: {
         facebook: 'https://facebook.com/megamartbd',
         instagram: 'https://instagram.com/megamart.bd',
@@ -25,7 +25,7 @@ export const seedSiteSettings = async () => {
       appInfoBanner: 'https://i.ibb.co/f8Mmf1N/megamart-appinfo-banner.jpg',
     });
 
-    console.log('✅ Mega Mart site settings seeded successfully!');
+    console.log('✅ Bikolpo site settings seeded successfully!');
   } else {
     console.log('⚠️ Site settings already exist, skipping seed.');
   }

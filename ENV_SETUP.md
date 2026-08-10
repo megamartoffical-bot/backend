@@ -1,4 +1,4 @@
-# Environment Setup Guide - Mega Mart Backend
+# Environment Setup Guide - Bikolpo Backend
 
 এটি Koro backend এর জন্য সম্পূর্ণ environment setup গাইড।
 
