@@ -3,6 +3,7 @@ import app from './app';
 import { Server } from 'http';
 import config from './config';
 import { seedSiteSettings } from './utils/seedSiteSettings';
+import { seedAdminUser } from './utils/seedAdminUser';
 
 const port = config.port || 5000;
 
@@ -23,5 +24,6 @@ async function main() {
 
 (() => {
   main();
-  seedSiteSettings()
+  seedSiteSettings();
+  seedAdminUser();
 })()
