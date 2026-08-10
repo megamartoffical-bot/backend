@@ -33,16 +33,18 @@ const allowedOrigins = [
   "http://localhost:5173",  // Vite dev server
   "http://localhost:3000",  // Customer frontend
   "http://localhost:3001",  // Admin dashboard
-  // Legacy domain
+  // Bekolpo domain
   "https://bekolpo.com",
-  "https://bekolpo.com",
+  "https://www.bekolpo.com",
   "https://admin.bekolpo.com",
   "https://www.admin.bekolpo.com",
+  "https://backend.bekolpo.com",
   // MegaMart production domain
   "https://mega-mart.store",
   "https://www.mega-mart.store",
   "https://admin.mega-mart.store",
   "https://apps.mega-mart.store",
+  "https://backend.mega-mart.store",
 ];
 
 app.use(
